@@ -1,10 +1,9 @@
 La siguiente página describe cada uno de los eventos registrados con ayuda de Mixpanel.
 
-# Home page
+# General events
 
 | Event name | Properties    |
 |-------------------|-------------|
-| Home viewed   | None |
 | Header logo mobile clicked   | None |
 | Header logo clicked   | None |
 | Menu option clicked   | Ex: Projects, Home, Contact |
@@ -18,4 +17,20 @@ La siguiente página describe cada uno de los eventos registrados con ayuda de M
 | View all projects clicked   | None |
 | Project clicked   | Project name |
 | Contact CTA clicked   | None |
+| Gallery show all pictures clicked   | None |
+
+# Home page
+
+| Event name | Properties    |
+|-------------------|-------------|
+| Home viewed   | None |
+
+# Contact page
+
+| Event name | Properties    |
+|-------------------|-------------|
+| RTC page viewed   | None |
+| RTC page video played   | None |
+| RTC video played   | None |
+
 
