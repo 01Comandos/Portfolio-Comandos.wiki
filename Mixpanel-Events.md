@@ -25,12 +25,19 @@ La siguiente página describe cada uno de los eventos registrados con ayuda de M
 |-------------------|-------------|
 | Home viewed   | None |
 
-# Contact page
+# RTC page
 
 | Event name | Properties    |
 |-------------------|-------------|
 | RTC page viewed   | None |
 | RTC page video played   | None |
-| RTC video played   | None |
+
+# Contact page
+
+| Event name | Properties    |
+|-------------------|-------------|
+| Contact page viewed   | None |
+| Message was sent | None |
+
 
 
