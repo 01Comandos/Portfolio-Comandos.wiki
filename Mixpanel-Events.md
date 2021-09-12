@@ -1,5 +1,7 @@
 La siguiente página describe cada uno de los eventos registrados con ayuda de Mixpanel.
 
+# Home page
+
 | Event name | Properties    |
 |-------------------|-------------|
 | Home viewed   | None |
@@ -13,3 +15,7 @@ La siguiente página describe cada uno de los eventos registrados con ayuda de M
 | Twitter clicked   | None |
 | Behance clicked   | None |
 | Instagram clicked   | None |
+| View all projects clicked   | None |
+| Project clicked   | Project name |
+| Contact CTA clicked   | None |
+
