@@ -7,7 +7,9 @@ La siguiente página describe cada uno de los eventos registrados con ayuda de M
 | Header logo clicked   | None |
 | Menu option clicked   | Ex: Projects, Home, Contact |
 | Header contact button clicked   | None |
-| Home viewed   | None |
-| Home viewed   | None |
-| Home viewed   | None |
-| Home viewed   | None |
+| Mobile menu option clicked   | None |
+| Linkedin clicked  | None |
+| Github clicked   | None |
+| Twitter clicked   | None |
+| Behance clicked   | None |
+| Instagram clicked   | None |
