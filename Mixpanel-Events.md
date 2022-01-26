@@ -25,19 +25,20 @@ La siguiente página describe cada uno de los eventos registrados con ayuda de M
 |-------------------|-------------|
 | Home viewed   | None |
 
-# RTC page
+# Project details
 
 | Event name | Properties    |
 |-------------------|-------------|
-| RTC page viewed   | None |
-| RTC page video played   | None |
+| page viewed   | None |
+| video played   | None |
+| dropdown [n] item [n] | None |
 
 # Contact page
 
 | Event name | Properties    |
 |-------------------|-------------|
 | Contact page viewed   | None |
-| [previous_route] to /contract | None |
+| [previous_route] to /contact | None |
 | Message was sent | None |
 
 
