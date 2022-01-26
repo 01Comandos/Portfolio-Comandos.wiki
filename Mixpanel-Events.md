@@ -37,6 +37,7 @@ La siguiente página describe cada uno de los eventos registrados con ayuda de M
 | Event name | Properties    |
 |-------------------|-------------|
 | Contact page viewed   | None |
+| [route] to /contract | None |
 | Message was sent | None |
 
 
